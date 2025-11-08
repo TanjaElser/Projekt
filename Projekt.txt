@@ -1,1 +1,9 @@
-Text zu Projekt
+Text zu Projekt Hausumbau Tanja Elser
+
+Erstellen einer Tabelle für Kosten und Fertigstellung Übersicht mit folgenden Inhalten:
+Spalten: Bauabschnitt; Beschreibung; Soll-Kosten; Ist-Kosten; Fertigstellungsdatum; aktuelles Datum(Bearbeitungsdatum --> automatisch generiert)
+Zeilen: eigener Input --> Input mit Eingabefunktion mittels Button (z.B "Bauabschnitt hinzufügen")
+Input soll bearbeitbar sein (einzelnen Zellen in der Tabelle)
+Aktuell veränderter Input soll ganz oben stehen --> gereiht nach aktuelles Datum.
+
+
